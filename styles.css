@@ -179,12 +179,12 @@ span {
     font-family: var(--font-young-serif);
 }
 
-.recipeDescription,
-.prepTimeTitle,
 li,
-.nutritionDescription,
 th,
 td,
+.recipeDescription,
+.prepTimeTitle,
+.nutritionDescription,
 .attribution {
     font-family: var(--font-outfit);
 }
