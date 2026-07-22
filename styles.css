@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+:root {
+    --font-young-serif: 'Young Serif';
+    --font-outfit: 'Outfit';
+    --p-size: 1rem;
+    --font-weight-400: 400;
+    --font-weight-600: 600;
+    --font-weight-700: 700;
+    --white: hsl(0, 0%, 100%);
+    --stone-100: hsl(30, 54%, 90%);
+    --stone-150: hsl(30, 18%, 87%);
+    --stone-600: hsl(30, 10%, 34%);
+    --stone-900: hsl(24, 5%, 18%);
+    --brown-800: hsl(14, 45%, 36%);
+    --rose-800: hsl(332, 51%, 32%);
+    --rose-50: hsl(330, 100%, 98%);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    max-width: 100%;
+}
+
+.omeletteImage {
+    width: 100%;
+}
+
+.textContainer {
+    padding: 2rem;
+}
+
+.recipeName {
+    margin-bottom: 1.25rem;
+    font-weight: var(--font-weight-700);
+    color: var(--stone-900);
+}
+
+.recipeDescription {
+    font-weight: var(--font-weight-400);
+    margin-bottom: 1.875rem;
+}
+
+.prepTimeSection {
+    padding: 1.125rem;
+    background-color: var(--rose-50);
+    margin-bottom: 1.563rem;
+}
+
+.prepTimeTitle {
+    font-weight: var(--font-weight-600);
+    color: var(--rose-800);
+    font-size: 1.2rem;
+    margin-bottom: 0.80rem;
+}
+
+.preparationList {
+    padding-left: 1.25rem;
+}
+
+.preparationList li {
+    margin-bottom: 0.625rem;
+    padding-left: 0.938rem;
+    list-style-type: square;
+}
+
+.preparationList li::marker {
+    color: var(--rose-800);
+    font-size: 0.688rem;
+}
+
+span {
+    font-weight: var(--font-weight-600);
+    color: var(--stone-900);
+}
+
+.ingredientsSection {
+    padding-bottom: 0.938rem;
+    border-bottom: 0.063rem solid var(--stone-150);
+}
+
+.ingredientsSubTitle {
+    margin-bottom: 0.625rem;
+}
+
+.ingredientsList {
+    padding-left: 1.25rem;
+}
+
+.ingredientsList li {
+    margin-bottom: 0.625rem;
+    padding-left: 0.938rem;
+    list-style-type: disc;
+}
+
+.ingredientsList li::marker {
+    color: var(--brown-800);
+    font-size: 0.688rem;
+}
+
+.instructionsSection {
+    padding-bottom: 0.938rem;
+    border-bottom: 0.063rem solid var(--stone-150);
+}
+
+.instructionsSubTitle {
+    margin: 1.25rem 0 0.625rem 0;
+}
+
+.instructionsList {
+    padding-left: 1.25rem;
+}
+
+.instructionsList li {
+    margin-bottom: 0.625rem;
+    padding-left: 0.938rem;
+}
+
+.instructionsList li::marker {
+    color: var(--brown-800);
+}
+
+.nutritionSection {
+    margin: 1.25rem 0 0 0;
+}
+
+.nutritionSubTitle,
+.nutritionDescription {
+    margin-bottom: 0.625rem;
+}
+
+.nutritionTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.nutritionTable tbody tr th {
+    width: 40%;
+    padding: 0.625rem 0 0.625rem 1.5rem;
+    text-align: left;
+    font-weight: normal;
+}
+
+.nutritionTable tbody tr td {
+    padding: 0.625rem 0;
+    text-align: left;
+}
+
+.nutritionTable tbody tr:not(:last-child) {
+    border-bottom: 0.063rem solid var(--stone-150);
+}
+
+.nutritionTable tbody tr td:last-child {
+    color: var(--brown-800);
+    font-weight: 800;
+}
+
+.attribution {
+    text-align: center;
+    background-color: var(--stone-100);
+}
+
+
+/* Group Section */
+.introSection,
+.ingredientsSubTitle,
+.instructionsSubTitle,
+.nutritionSubTitle {
+    font-family: var(--font-young-serif);
+}
+
+.recipeDescription,
+.prepTimeTitle,
+li,
+.nutritionDescription,
+th,
+td,
+.attribution {
+    font-family: var(--font-outfit);
+}
+
+.ingredientsSubTitle,
+.instructionsSubTitle,
+.nutritionSubTitle {
+    color: var(--brown-800);
+    font-weight: 800;
+}
+
+.recipeDescription,
+.preparationList li,
+.ingredientsList,
+.instructionsList,
+.nutritionDescription,
+.nutritionTable tbody tr td:nth-child(1) {
+    color: var(--stone-600);
+}
+
+
+/* Media Queries */
+@media (min-width: 48rem) {
+    .container {
+        background-color: var(--stone-100);
+    }
+
+    .card {
+        width: 48rem;
+        margin: 5rem;
+        border-radius: 15px;
+        padding: 2rem;
+        background-color: var(--white);
+    }
+
+    .textContainer {
+        padding: 0;
+    }
+
+    .omeletteImage {
+        border-radius: 15px;
+    }
+
+    .nutritionTable tbody tr td {
+        width: 40%;
+    }
+}
