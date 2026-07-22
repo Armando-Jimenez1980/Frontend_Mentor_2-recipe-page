@@ -20,8 +20,8 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
-- Solution URL: [Github repository](https://github.com/Armando-Jimenez1980/Frontend_Mentor_2-recipe-page.git)
-- Live Site URL: [Live Site](https://armando-jimenez1980.github.io/Frontend_Mentor_2-recipe-page/)
+- Solution URL: [Github repository](https://github.com/Armando-Jimenez1980/Frontend_Mentor_4-recipe-page.git)
+- Live Site URL: [Live Site](https://armando-jimenez1980.github.io/Frontend_Mentor_4-recipe-page/)
 
 ## My process
 
